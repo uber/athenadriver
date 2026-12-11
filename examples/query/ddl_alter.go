@@ -34,9 +34,9 @@ import (
 	"database/sql"
 	"log"
 
-	secret "github.com/uber/athenadriver/examples/constants"
+	secret "github.com/grafana/athenadriver/examples/constants"
 
-	drv "github.com/uber/athenadriver/go"
+	drv "github.com/grafana/athenadriver/go"
 )
 
 func main() {

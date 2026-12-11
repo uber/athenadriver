@@ -24,10 +24,10 @@ import (
 	"database/sql"
 	"log"
 
-	secret "github.com/uber/athenadriver/examples/constants"
+	secret "github.com/grafana/athenadriver/examples/constants"
 	"go.uber.org/zap"
 
-	drv "github.com/uber/athenadriver/go"
+	drv "github.com/grafana/athenadriver/go"
 )
 
 func main() {

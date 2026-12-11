@@ -30,8 +30,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	secret "github.com/uber/athenadriver/examples/constants"
-	drv "github.com/uber/athenadriver/go"
+	secret "github.com/grafana/athenadriver/examples/constants"
+	drv "github.com/grafana/athenadriver/go"
 	"go.uber.org/config"
 	"go.uber.org/fx"
 )

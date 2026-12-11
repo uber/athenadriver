@@ -24,9 +24,9 @@ import (
 	"context"
 	"strings"
 
-	drv "github.com/uber/athenadriver/go"
-	"github.com/uber/athenadriver/lib/configfx"
-	"github.com/uber/athenadriver/lib/queryfx"
+	drv "github.com/grafana/athenadriver/go"
+	"github.com/grafana/athenadriver/lib/configfx"
+	"github.com/grafana/athenadriver/lib/queryfx"
 	"go.uber.org/fx"
 )
 

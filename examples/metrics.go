@@ -27,12 +27,12 @@ import (
 	"log"
 	"time"
 
-	"github.com/cactus/go-statsd-client/statsd"
+	"github.com/cactus/go-statsd-client/v5/statsd"
 	tallystatsd "github.com/uber-go/tally/v4/statsd"
 
 	"github.com/uber-go/tally/v4"
-	secret "github.com/uber/athenadriver/examples/constants"
-	drv "github.com/uber/athenadriver/go"
+	secret "github.com/grafana/athenadriver/examples/constants"
+	drv "github.com/grafana/athenadriver/go"
 )
 
 func newScope() (tally.Scope, io.Closer) {

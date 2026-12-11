@@ -24,9 +24,9 @@ import (
 	"database/sql"
 	"log"
 
-	secret "github.com/uber/athenadriver/examples/constants"
+	secret "github.com/grafana/athenadriver/examples/constants"
 
-	drv "github.com/uber/athenadriver/go"
+	drv "github.com/grafana/athenadriver/go"
 )
 
 // https://aws.amazon.com/about-aws/whats-new/2019/09/amazon-athena-adds-support-inserting-data-into-table-results-of-select-query/
